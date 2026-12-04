@@ -1,0 +1,20 @@
+{
+  "name": "plantuml_markdown",
+  "package": "plantuml-markdown",
+  "version": "1.0.0",
+  "title": "مكتبة plantuml_markdown — مكتبة plantuml_markdown للغة APL للغة APL",
+  "description": "مكتبة plantuml_markdown للغة APL. كلمات عربية للغة APL تلف حزمة plantuml_markdown.",
+  "entry": "plantuml_markdown_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "plantuml-markdown"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "plantuml_markdown"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-plantuml_markdown"
+}
