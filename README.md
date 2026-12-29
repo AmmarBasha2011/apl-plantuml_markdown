@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة plantuml_markdown للغة APL
 
 مكتبة plantuml_markdown للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `plantuml_markdown`.
